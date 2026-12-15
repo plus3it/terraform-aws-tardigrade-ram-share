@@ -12,25 +12,24 @@ provider configs for the tests require that you use a profiles with the names `r
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 0.13 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.0 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.0 |
 
 ## Resources
 
-| Name | Type |
-|------|------|
+No resources.
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_name"></a> [name](#input\_name) | Name of the resource share | `string` | n/a | yes |
 | <a name="input_allow_external_principals"></a> [allow\_external\_principals](#input\_allow\_external\_principals) | Boolean indicating whether principals outside the AWS organization can be associated with the resource share | `bool` | `false` | no |
 | <a name="input_principals"></a> [principals](#input\_principals) | List of principals to associate with the resource share. Possible values are an AWS account ID, an AWS Organizations Organization ARN, or an AWS Organizations Organization Unit ARN. | `list(string)` | `[]` | no |
@@ -41,7 +40,7 @@ provider configs for the tests require that you use a profiles with the names `r
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_principal_associations"></a> [principal\_associations](#output\_principal\_associations) | Object with the AWS RAM principal associations resources |
 | <a name="output_resource_associations"></a> [resource\_associations](#output\_resource\_associations) | Object with the AWS RAM resource associations resources |
 | <a name="output_resource_share"></a> [resource\_share](#output\_resource\_share) | Object with the AWS RAM resource share resource |
